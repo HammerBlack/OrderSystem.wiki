@@ -1,7 +1,4 @@
 # HTML
-Note something
-## Form
-## Table
 ``
 <!DOCTYPE html>
 <html>
